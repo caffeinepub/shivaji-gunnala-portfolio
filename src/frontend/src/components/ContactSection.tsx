@@ -45,7 +45,7 @@ export function ContactSection() {
     <section
       id="contact"
       className="py-24 px-4"
-      style={{ background: "oklch(0.085 0.02 240)" }}
+      style={{ background: "#f5f7ff" }}
     >
       <div className="max-w-6xl mx-auto">
         <div
@@ -53,14 +53,17 @@ export function ContactSection() {
           className={`animate-on-scroll${inView ? " in-view" : ""}`}
         >
           <div className="mb-12">
-            <h2 className="font-display text-4xl font-bold text-foreground mb-3">
+            <h2
+              className="font-display text-4xl font-bold mb-3"
+              style={{ color: "#1a2040" }}
+            >
               Get In Touch
             </h2>
             <div
               className="w-12 h-1 rounded-full"
-              style={{ background: "oklch(0.60 0.22 240)" }}
+              style={{ background: "oklch(0.50 0.22 240)" }}
             />
-            <p className="text-muted-foreground font-sans mt-4">
+            <p className="font-sans mt-4" style={{ color: "#5a6380" }}>
               Have a question or want to connect? Drop me a message.
             </p>
           </div>
@@ -76,22 +79,32 @@ export function ContactSection() {
                     target={link.href.startsWith("http") ? "_blank" : undefined}
                     rel="noopener noreferrer"
                     data-ocid={link.ocid}
-                    className="flex items-center gap-4 p-4 rounded-xl border border-border bg-card hover:border-primary/40 transition-colors group"
+                    className="flex items-center gap-4 p-4 rounded-xl transition-colors group"
+                    style={{
+                      background: "#ffffff",
+                      border: "1px solid #dde3f0",
+                    }}
                   >
                     <div
                       className="p-2 rounded-lg"
-                      style={{ background: "oklch(0.60 0.22 240 / 0.15)" }}
+                      style={{ background: "oklch(0.50 0.22 240 / 0.12)" }}
                     >
                       <Icon
                         size={20}
-                        style={{ color: "oklch(0.65 0.20 240)" }}
+                        style={{ color: "oklch(0.45 0.22 240)" }}
                       />
                     </div>
                     <div>
-                      <div className="text-xs text-muted-foreground font-sans">
+                      <div
+                        className="text-xs font-sans"
+                        style={{ color: "#7a88aa" }}
+                      >
                         {link.label}
                       </div>
-                      <div className="text-sm font-sans font-medium text-foreground group-hover:text-primary transition-colors">
+                      <div
+                        className="text-sm font-sans font-medium"
+                        style={{ color: "#1a2040" }}
+                      >
                         {link.value}
                       </div>
                     </div>
@@ -104,7 +117,8 @@ export function ContactSection() {
               <div>
                 <Label
                   htmlFor="contact-name"
-                  className="font-sans text-sm text-muted-foreground mb-1.5 block"
+                  className="font-sans text-sm mb-1.5 block"
+                  style={{ color: "#3a4560" }}
                 >
                   Name
                 </Label>
@@ -117,13 +131,19 @@ export function ContactSection() {
                     setForm((p) => ({ ...p, name: e.target.value }))
                   }
                   required
-                  className="bg-input border-border font-sans"
+                  className="font-sans"
+                  style={{
+                    background: "#ffffff",
+                    border: "1px solid #c8d0e8",
+                    color: "#1a2040",
+                  }}
                 />
               </div>
               <div>
                 <Label
                   htmlFor="contact-email"
-                  className="font-sans text-sm text-muted-foreground mb-1.5 block"
+                  className="font-sans text-sm mb-1.5 block"
+                  style={{ color: "#3a4560" }}
                 >
                   Email
                 </Label>
@@ -137,13 +157,19 @@ export function ContactSection() {
                     setForm((p) => ({ ...p, email: e.target.value }))
                   }
                   required
-                  className="bg-input border-border font-sans"
+                  className="font-sans"
+                  style={{
+                    background: "#ffffff",
+                    border: "1px solid #c8d0e8",
+                    color: "#1a2040",
+                  }}
                 />
               </div>
               <div>
                 <Label
                   htmlFor="contact-message"
-                  className="font-sans text-sm text-muted-foreground mb-1.5 block"
+                  className="font-sans text-sm mb-1.5 block"
+                  style={{ color: "#3a4560" }}
                 >
                   Message
                 </Label>
@@ -157,13 +183,19 @@ export function ContactSection() {
                     setForm((p) => ({ ...p, message: e.target.value }))
                   }
                   required
-                  className="bg-input border-border font-sans resize-none"
+                  className="font-sans resize-none"
+                  style={{
+                    background: "#ffffff",
+                    border: "1px solid #c8d0e8",
+                    color: "#1a2040",
+                  }}
                 />
               </div>
               <Button
                 data-ocid="contact.submit.button"
                 type="submit"
-                className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-display font-semibold"
+                className="w-full font-display font-semibold"
+                style={{ background: "oklch(0.45 0.22 240)", color: "#ffffff" }}
               >
                 Send Message
               </Button>
